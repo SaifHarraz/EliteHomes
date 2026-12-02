@@ -19,7 +19,6 @@ A luxury real estate landing page with a full-featured mega-menu navbar, propert
 
 - **HTML5** — Semantic, accessible markup
 - **CSS3** — Custom property styles (`styles.min.css`, `media.min.css`) layered on Bootstrap
-- **JavaScript (Vanilla)** — Interactive behaviors and Bootstrap component initialization
 - **Bootstrap 5** — Grid, navbar, dropdowns, carousel, accordion, tabs, scroll spy
 - **Font Awesome** — Icon library
 
